@@ -13,6 +13,7 @@ To play it online, turn on GitHub Pages for this repo (Settings → Pages → de
 | Path | Contents |
 |------|----------|
 | `index.html` | The game |
+| `art/*.svg` | The house pictures the game loads (one per neighborhood and condition) |
 | `art/house/` | House icons and scenes for each neighborhood and condition (pristine, worn, shabby, condemned), plus the Python scripts that generate them |
 | `art/logo/` | The game logo and earlier logo options |
 | `docs/game-design-doc.pdf` | The game design document |
